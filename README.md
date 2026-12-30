@@ -69,11 +69,12 @@ Open `index.html` directly in a modern browser. No install or build step is requ
 This is a user-site repository named `camypau633.github.io`. Publish the repository root from the `main` branch:
 
 1. Open **Settings → Pages** in the repository.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select branch **main** and folder **/(root)**, then save.
-4. Wait for the Pages deployment to complete and open https://camypau633.github.io/.
+2. Under **Build and deployment**, choose **GitHub Actions** as the source.
+3. Keep the workflow at `.github/workflows/deploy-pages.yml` enabled.
+4. Push changes to `main` or run **Deploy portfolio to GitHub Pages** manually from the Actions tab.
+5. Open https://camypau633.github.io/ after the deployment job succeeds.
 
-The site is static; no secrets, environment variables, build command, or GitHub Actions workflow are required.
+The workflow publishes the repository root as a static Pages artifact. No secrets, environment variables, or build command are required.
 
 ## Maintenance notes
 
