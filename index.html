@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fafc">
+  <meta name="description" content="Camypau Web Tools — practical client-side calculators, configurators and commerce tools built with HTML, CSS and Vanilla JavaScript.">
+  <title>Camypau Web Tools — Client-Side Web Engineering</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top" aria-label="Camypau Web Tools home">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-name">Camypau <span>Web Tools</span></span>
+      </a>
+      <div class="topbar-right">
+        <span class="availability"><i aria-hidden="true"></i><span data-i18n="availability">Available for custom builds</span></span>
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a href="#projects" data-i18n="navProjects">Projects</a>
+          <a href="#capabilities" data-i18n="navCapabilities">Capabilities</a>
+          <a href="#contact" data-i18n="navContact">Contact</a>
+        </nav>
+        <div class="language-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-button is-active" data-lang="en" aria-pressed="true">EN</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" class="lang-button" data-lang="ru" aria-pressed="false">RU</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero page-shell">
+      <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="eyebrow">CLIENT-SIDE INTERACTIVE TOOLS · ZERO BACKEND OVERHEAD</span></p>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1 data-i18n="heroTitle">Custom calculators, configurators, and commerce tools built for conversion.</h1>
+          <p class="hero-description" data-i18n="heroDescription">Fast, self-contained HTML5/CSS3/Vanilla JS web applications hosted on GitHub Pages or embedded into any existing website — no monthly SaaS fees or heavy frameworks.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects" data-i18n="explore">Explore Live Demos ↓</a>
+            <a class="button button-secondary" href="#contact" data-i18n="request">Request a Custom Tool <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <aside class="hero-note" aria-label="Engineering principles">
+          <div class="note-top"><span data-i18n="buildNote">BUILD PRINCIPLES</span><span class="note-index">/ 04</span></div>
+          <div class="principle"><span>01</span><span data-i18n="principle1">No framework runtime</span></div>
+          <div class="principle"><span>02</span><span data-i18n="principle2">No backend dependency</span></div>
+          <div class="principle"><span>03</span><span data-i18n="principle3">Readable source code</span></div>
+          <div class="principle"><span>04</span><span data-i18n="principle4">Deployable anywhere</span></div>
+        </aside>
+      </div>
+      <div class="hero-meta"><span data-i18n="heroMetaLeft">INDEPENDENT WEB ENGINEERING</span><span data-i18n="heroMetaRight">HTML · CSS · JAVASCRIPT</span></div>
+    </section>
+
+    <section class="projects-section section-shell" id="projects">
+      <div class="section-heading">
+        <div><p class="section-kicker" data-i18n="selectedWork">SELECTED WORK / 2026</p><h2 data-i18n="projectsTitle">Live projects</h2></div>
+        <p data-i18n="projectsIntro">Three focused tools. Each one solves a defined commercial workflow and runs entirely in the browser.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="spec-header">
+            <div class="spec-top"><span>01 / FINTECH &amp; B2B</span><span class="spec-status"><i></i><span data-i18n="liveDemo">LIVE DEMO</span></span></div>
+            <div class="spec-screen roi-screen" aria-label="ROI estimator preview">
+              <div class="screen-label" data-i18n="roiReadout">PROJECTED REVENUE / 6 MONTHS</div>
+              <div class="screen-value">$198,720</div>
+              <div class="screen-bottom"><span>ROI <b>567%</b></span><span>PAYBACK <b>2.1 mo</b></span><span>MODEL <b>01—06</b></span></div>
+              <div class="mini-chart" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="spec-stack"><span>VANILLA JS</span><span>HTML5 CANVAS</span><span>URL STATE</span><span>PNG EXPORT</span></div>
+          </div>
+          <div class="project-body">
+            <p class="project-number" data-i18n="project01">PROJECT 01</p>
+            <h3>Northstar Growth</h3>
+            <p class="project-subtitle" data-i18n="roiTitle">B2B ROI &amp; Retainer Estimator</p>
+            <p class="project-description" data-i18n="roiDescription">Interactive agency pricing and ad-spend return modeler with a six-month cumulative revenue projection.</p>
+            <div class="feature-block"><span class="feature-label" data-i18n="keyFeatures">KEY FEATURES</span><p data-i18n="roiFeatures">Real-time financial modeling, Canvas chart, shareable URL state, and client-side PNG quote export.</p></div>
+            <a class="project-link" href="https://camypau633.github.io/roi-estimator-demo/" target="_blank" rel="noopener noreferrer"><span data-i18n="launchDemo">Launch Live Demo</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="spec-header">
+            <div class="spec-top"><span>02 / HARDWARE &amp; ENERGY</span><span class="spec-status"><i></i><span data-i18n="liveDemo">LIVE DEMO</span></span></div>
+            <div class="spec-screen solar-screen" aria-label="Solar configurator preview">
+              <div class="screen-label" data-i18n="solarReadout">SYSTEM CONFIGURATION</div>
+              <div class="solar-layout"><div><div class="solar-capacity">8.4 <small>kW</small></div><div class="solar-caption" data-i18n="arrayCapacity">ARRAY CAPACITY</div></div><div class="solar-metrics"><span><b>30%</b><small data-i18n="taxCredit">TAX CREDIT</small></span><span><b>14</b><small data-i18n="panels">PANELS</small></span></div></div>
+              <div class="solar-bar"><i></i></div>
+              <div class="screen-bottom"><span data-i18n="compatibility">COMPATIBILITY</span><b class="valid-state">✓ <span data-i18n="validated">VALIDATED</span></b></div>
+            </div>
+            <div class="spec-stack"><span>VANILLA JS</span><span>RULE ENGINE</span><span>LOCALSTORAGE</span><span>CSV EXPORT</span></div>
+          </div>
+          <div class="project-body">
+            <p class="project-number" data-i18n="project02">PROJECT 02</p>
+            <h3>Gridline Solar</h3>
+            <p class="project-subtitle" data-i18n="solarTitle">Residential Solar &amp; Battery Configurator</p>
+            <p class="project-description" data-i18n="solarDescription">An engineering hardware planner calculating energy offset, 30% federal tax credit economics, and inverter/array compatibility.</p>
+            <div class="feature-block"><span class="feature-label" data-i18n="keyFeatures">KEY FEATURES</span><p data-i18n="solarFeatures">Electrical compatibility validation, up to three saved build comparisons, and UTF-8 CSV specification export.</p></div>
+            <a class="project-link" href="https://camypau633.github.io/solar-configurator-demo/" target="_blank" rel="noopener noreferrer"><span data-i18n="launchDemo">Launch Live Demo</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="spec-header">
+            <div class="spec-top"><span>03 / HEADLESS COMMERCE</span><span class="spec-status"><i></i><span data-i18n="liveDemo">LIVE DEMO</span></span></div>
+            <div class="spec-screen commerce-screen" aria-label="Commerce order builder preview">
+              <div class="screen-label" data-i18n="catalogReadout">CATALOG / ORDER SUMMARY</div>
+              <div class="commerce-row"><span class="product-swatch swatch-one"></span><span class="commerce-product">Modular Workbench</span><b>$1,600</b></div>
+              <div class="commerce-row"><span class="product-swatch swatch-two"></span><span class="commerce-product">Storage Cabinet</span><b>$840</b></div>
+              <div class="commerce-total"><span data-i18n="orderTotal">ORDER TOTAL</span><strong>$2,440</strong></div>
+              <div class="screen-bottom"><span>CSV SYNC</span><b class="valid-state">● <span data-i18n="connected">CONNECTED</span></b></div>
+            </div>
+            <div class="spec-stack"><span>VANILLA JS</span><span>GOOGLE SHEETS CSV</span><span>MESSENGER API</span><span>CART STATE</span></div>
+          </div>
+          <div class="project-body">
+            <p class="project-number" data-i18n="project03">PROJECT 03</p>
+            <h3>Northline Supply</h3>
+            <p class="project-subtitle" data-i18n="commerceTitle">Google Sheets E-Commerce &amp; Order Builder</p>
+            <p class="project-description" data-i18n="commerceDescription">A low-maintenance B2B/D2C catalog synced from a Google Sheets CSV feed, with live stock and volume pricing tiers.</p>
+            <div class="feature-block"><span class="feature-label" data-i18n="keyFeatures">KEY FEATURES</span><p data-i18n="commerceFeatures">Custom CSV parser with local fallback catalog, instant search and filters, persistent cart, and Telegram/WhatsApp order dispatch.</p></div>
+            <a class="project-link" href="https://camypau633.github.io/sheets-e/" target="_blank" rel="noopener noreferrer"><span data-i18n="launchDemo">Launch Live Demo</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="capabilities-section section-shell" id="capabilities">
+      <div class="section-heading">
+        <div><p class="section-kicker" data-i18n="deliveryStandard">DELIVERY STANDARD / 03</p><h2 data-i18n="capabilitiesTitle">Built to stay simple.</h2></div>
+        <p data-i18n="capabilitiesIntro">A practical architecture that keeps ownership, operating costs, and future changes straightforward.</p>
+      </div>
+      <div class="capability-grid">
+        <article class="capability-card"><span class="capability-number">01</span><h3 data-i18n="cap1Title">Zero Lock-In Architecture</h3><p data-i18n="cap1Text">Runs on static hosting — GitHub Pages, Netlify, Vercel, or an existing website. No database and no recurring server bills.</p><div class="capability-tags"><span>STATIC HOSTING</span><span>NO DATABASE</span></div></article>
+        <article class="capability-card"><span class="capability-number">02</span><h3 data-i18n="cap2Title">Bilingual &amp; Localized</h3><p data-i18n="cap2Text">Native EN/RU interfaces, tabular currency formatting, and clear data exports: PNG, CSV, and structured messenger orders.</p><div class="capability-tags"><span>EN / RU</span><span>DATA EXPORT</span></div></article>
+        <article class="capability-card"><span class="capability-number">03</span><h3 data-i18n="cap3Title">Fast Turnaround &amp; Integration</h3><p data-i18n="cap3Text">Clean, documented source code, ready for standalone deployment or integration through an iframe or script.</p><div class="capability-tags"><span>DOCUMENTED</span><span>EMBED-READY</span></div></article>
+      </div>
+    </section>
+
+    <section class="contact-section section-shell" id="contact">
+      <div class="contact-heading">
+        <p class="section-kicker" data-i18n="contactKicker">START WITH THE WORKFLOW</p>
+        <h2 data-i18n="contactTitle">What should the tool make easier?</h2>
+        <p data-i18n="contactIntro">Describe the outcome and the essential inputs. The brief builder will format a concise project request you can send or copy.</p>
+      </div>
+      <div class="brief-panel">
+        <div class="brief-panel-head"><div><span class="panel-index">BRIEF / 01</span><h3 data-i18n="scopeTitle">Quick Project Scope Builder</h3></div><span class="panel-private" data-i18n="localOnly">LOCAL · NO FORM SUBMISSION</span></div>
+        <div class="brief-fields">
+          <label class="field"><span data-i18n="toolType">TOOL TYPE</span><select id="toolType"><option value="roi" data-i18n="typeRoi">ROI / Pricing Calculator</option><option value="configurator" data-i18n="typeConfigurator">Product Configurator</option><option value="catalog" data-i18n="typeCatalog">Google Sheets Catalog</option><option value="custom" data-i18n="typeCustom">Custom Web Tool</option></select></label>
+          <label class="field"><span data-i18n="interfaceLanguage">INTERFACE LANGUAGE</span><select id="briefLanguage"><option value="EN">EN</option><option value="RU">RU</option><option value="EN + RU">EN + RU</option></select></label>
+          <label class="field field-wide"><span data-i18n="projectNote">PROJECT NOTE</span><textarea id="projectNote" rows="4" maxlength="1200" data-i18n-placeholder="notePlaceholder" placeholder="What should the tool calculate, configure, or automate?"></textarea></label>
+        </div>
+        <div class="brief-actions"><button type="button" class="button button-primary" id="copyBrief" data-i18n="copyBrief">Copy Project Brief</button><span class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></span></div>
+        <div class="contact-channels" id="contactChannels">
+          <span data-i18n="sendVia">SEND VIA</span>
+          <a id="telegramLink" class="channel-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Telegram ↗</a>
+          <a id="whatsappLink" class="channel-link" href="#" target="_blank" rel="noopener noreferrer" hidden>WhatsApp ↗</a>
+          <a id="emailLink" class="channel-link" href="#" hidden>Email ↗</a>
+          <a id="lavaLink" class="channel-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Lava ↗</a>
+          <span id="channelNotice" class="channel-notice" data-i18n="channelNotice">Copy the brief, then share it through your preferred channel.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner"><a class="footer-brand" href="#top">Camypau Web Tools</a><span data-i18n="footerLine">Independent client-side web engineering · HTML / CSS / JavaScript</span><a href="#top" class="back-top" data-i18n="backTop">Back to top ↑</a></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> CAMYPAU</span><span data-i18n="footerNote">Built for ownership, speed, and straightforward maintenance.</span></div>
+  </footer>
+</body>
+</html>
