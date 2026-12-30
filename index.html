@@ -141,26 +141,15 @@
 
     <section class="contact-section section-shell" id="contact">
       <div class="contact-heading">
-        <p class="section-kicker" data-i18n="contactKicker">START WITH THE WORKFLOW</p>
-        <h2 data-i18n="contactTitle">What should the tool make easier?</h2>
-        <p data-i18n="contactIntro">Describe the outcome and the essential inputs. The brief builder will format a concise project request you can send or copy.</p>
+        <p class="section-kicker" data-i18n="contactKicker">GET IN TOUCH</p>
+        <h2 data-i18n="contactTitle">Have a project in mind?</h2>
+        <p data-i18n="contactIntro">Contact me directly to discuss your project, requirements, and next steps.</p>
       </div>
-      <div class="brief-panel">
-        <div class="brief-panel-head"><div><span class="panel-index">BRIEF / 01</span><h3 data-i18n="scopeTitle">Quick Project Scope Builder</h3></div><span class="panel-private" data-i18n="localOnly">LOCAL · NO FORM SUBMISSION</span></div>
-        <div class="brief-fields">
-          <label class="field"><span data-i18n="toolType">TOOL TYPE</span><select id="toolType"><option value="roi" data-i18n="typeRoi">ROI / Pricing Calculator</option><option value="configurator" data-i18n="typeConfigurator">Product Configurator</option><option value="catalog" data-i18n="typeCatalog">Google Sheets Catalog</option><option value="custom" data-i18n="typeCustom">Custom Web Tool</option></select></label>
-          <label class="field"><span data-i18n="interfaceLanguage">INTERFACE LANGUAGE</span><select id="briefLanguage"><option value="EN">EN</option><option value="RU">RU</option><option value="EN + RU">EN + RU</option></select></label>
-          <label class="field field-wide"><span data-i18n="projectNote">PROJECT NOTE</span><textarea id="projectNote" rows="4" maxlength="1200" data-i18n-placeholder="notePlaceholder" placeholder="What should the tool calculate, configure, or automate?"></textarea></label>
-        </div>
-        <div class="brief-actions"><button type="button" class="button button-primary" id="copyBrief" data-i18n="copyBrief">Copy Project Brief</button><span class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></span></div>
-        <div class="contact-channels" id="contactChannels">
-          <span data-i18n="sendVia">SEND VIA</span>
-          <a id="telegramLink" class="channel-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Telegram ↗</a>
-          <a id="whatsappLink" class="channel-link" href="#" target="_blank" rel="noopener noreferrer" hidden>WhatsApp ↗</a>
-          <a id="emailLink" class="channel-link" href="#" hidden>Email ↗</a>
-          <a id="lavaLink" class="channel-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Lava ↗</a>
-          <span id="channelNotice" class="channel-notice" data-i18n="channelNotice">Copy the brief, then share it through your preferred channel.</span>
-        </div>
+      <div class="contact-channels" id="contactChannels" aria-label="Contact links">
+        <a id="telegramLink" class="channel-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Telegram ↗</a>
+        <a id="whatsappLink" class="channel-link" href="#" target="_blank" rel="noopener noreferrer" hidden>WhatsApp ↗</a>
+        <a id="emailLink" class="channel-link" href="#" hidden>Email ↗</a>
+        <a id="lavaLink" class="channel-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Lava ↗</a>
       </div>
     </section>
   </main>
