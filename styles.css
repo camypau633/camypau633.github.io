@@ -136,3 +136,15 @@ h1{max-width:800px;margin:0;font-size:clamp(38px,5.1vw,64px);line-height:1.08;le
 @media(max-width:680px){.page-shell,.section-shell{width:calc(100% - 36px)}.topbar-inner{width:calc(100% - 32px);height:62px}.brand{font-size:13px}.brand-mark{width:30px;height:30px}.topbar-right{gap:12px}.desktop-nav{display:none}.hero{padding-top:54px}.hero-grid{grid-template-columns:1fr;gap:27px;margin-top:19px}h1{font-size:clamp(36px,10vw,50px)}.hero-description{font-size:14px;margin-top:16px}.hero-actions{margin-top:22px}.hero-actions .button{font-size:11px;padding-inline:12px}.hero-note{max-width:none}.hero-meta{margin-top:38px;font-size:8px}.projects-section{padding-top:62px}.section-heading{display:block;margin-bottom:20px}.section-heading>p{margin-top:12px}.project-grid{grid-template-columns:1fr;gap:13px}.project-card:last-child{grid-column:auto}.project-card:last-child .project-body{min-height:0}.spec-screen{height:148px}.capabilities-section{padding-top:72px}.capability-grid{grid-template-columns:1fr}.capability-card{min-height:0;padding:19px}.capability-card+.capability-card{border-left:0;border-top:1px solid var(--line)}.capability-card h3{margin-top:12px}.contact-section{padding-top:75px;padding-bottom:68px;grid-template-columns:1fr;gap:24px}.brief-panel{padding:16px}.brief-panel-head{display:block}.panel-private{display:block;text-align:left;margin-top:7px}.brief-fields{gap:12px}.footer-inner,.footer-bottom{width:calc(100% - 36px)}.footer-inner{align-items:flex-start;flex-wrap:wrap;padding:16px 0;gap:7px 15px}.footer-inner>span{flex-basis:100%;order:3}.back-top{margin-left:auto}.footer-bottom{font-size:8px}.footer-bottom span:last-child{text-align:right;max-width:56%}}
 @media(max-width:390px){.brand-name span{display:none}.brief-fields{grid-template-columns:1fr}.field-wide{grid-column:auto}.hero-actions{align-items:stretch;flex-direction:column}.hero-actions .button{width:100%}.footer-bottom{align-items:flex-start;padding:10px 0;flex-direction:column;gap:5px}.footer-bottom span:last-child{text-align:left;max-width:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+
+/* Direct contact links in the header and footer */
+.direct-contact{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.direct-contact a{color:var(--ink);font-size:11px;font-weight:650;text-decoration:none;white-space:nowrap}
+.direct-contact a:hover{color:var(--accent)}
+@media(max-width:760px){
+  .direct-contact-top{gap:9px}
+  .direct-contact-top a{font-size:10px}
+  .footer-inner{row-gap:12px}
+  .direct-contact-bottom{order:3;width:100%}
+}
