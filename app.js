@@ -1,8 +1,8 @@
 /* Add your real contact details below. Empty values hide the corresponding link. */
-const TELEGRAM_HANDLE = "";
+const TELEGRAM_HANDLE = "@camypau633";
 const WHATSAPP_NUMBER = "";
 const CONTACT_EMAIL = "";
-const LAVA_TOP_URL = "";
+const LAVA_TOP_URL = "https://app.lava.top/3801793997";
 
 const COPY = {
   en: {
