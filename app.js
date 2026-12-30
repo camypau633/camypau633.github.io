@@ -40,12 +40,13 @@ let currentLanguage = getLanguage();
 function normalizeTelegram(value) {
   return value.trim()
     .replace(/^@/, "")
-    .replace(/^https?:\\/\\/(www\\.)?t\\.me\\//, "")
-    .replace(/\\/$/, "");
+    .replace("https://t.me/", "")
+    .replace("http://t.me/", "")
+    .replace(/\/$/, "");
 }
 
 function normalizePhone(value) {
-  return value.replace(/[^\\d]/g, "");
+  return value.replace(/[^\d]/g, "");
 }
 
 function updateContactLinks() {
